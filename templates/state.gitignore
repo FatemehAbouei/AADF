@@ -1,0 +1,8 @@
+tasks.sqlite3*
+context.md
+context-output/
+backups/
+dashboard-*.html
+tools/__pycache__/
+orchestrator.sqlite3*
+run-plans/
