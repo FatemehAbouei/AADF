@@ -42,6 +42,7 @@ def sanitize(text):
     return TOKEN.sub('[REDACTED]',text)
 
 def snapshot(root, include, patterns, max_files, max_bytes, per_file):
+    root = Path(root).resolve()
     paths,mode=candidates(root)
     index=[]; contents={}; total=0; skipped=0
     for rel in paths:

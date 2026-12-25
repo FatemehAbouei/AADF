@@ -119,6 +119,10 @@ class Integration(unittest.TestCase):
         idx,_,mode,_,_=context.snapshot(self.project,True,[],10,1000,100)
         self.assertEqual(mode,'git')
         self.assertEqual([r['path'] for r in idx],['main.py'])
+        alias = self.project / '..' / self.project.name
+        idx,_,mode,_,_=context.snapshot(alias,True,[],10,1000,100)
+        self.assertEqual(mode,'git')
+        self.assertEqual([r['path'] for r in idx],['main.py'])
     def test_external_stage_contract(self):
         from types import SimpleNamespace
         output=self.base/'outputs'; output.mkdir()
