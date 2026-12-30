@@ -1,4 +1,4 @@
-# AADF v0.3 — Bounded Autonomous Agentic Development Framework
+# AADF v0.3 — Bounded AI Agentic Development Framework
 راهنمای فارسی | Windows CMD | Python 3.10+ | OpenCode
 
 این نسخه ادامه AADF v0.1 و v0.2 است و الگوی پنج فایل AI Context قبلی (استخراج Context، Gitingest و Graphify) را با نصب و مدیریت تسک ادغام می‌کند. هیچ پکیج خارجی برای هسته لازم نیست. OpenCode موتور اجرای Agent است؛ این مخزن یک سرور مستقل یا مدل آموزش‌دیده نیست.

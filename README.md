@@ -1,5 +1,4 @@
-
-# AADF — Autonomous Agentic Development Framework
+# AADF — AI Agentic Development Framework
 
 [![Version](https://img.shields.io/badge/version-0.3.0-blue)](https://github.com/FatemehAbouei/AADF)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://www.python.org/)
