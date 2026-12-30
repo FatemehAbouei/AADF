@@ -4,6 +4,7 @@
 [![Version](https://img.shields.io/badge/version-0.3.0-blue)](https://github.com/FatemehAbouei/AADF)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://www.python.org/)
 [![Tests](https://github.com/FatemehAbouei/AADF/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/FatemehAbouei/AADF/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey)]()
 [![OpenCode](https://img.shields.io/badge/OpenCode-Compatible-orange)](https://opencode.ai/)
 
@@ -262,3 +263,8 @@ GitHub: [@FatemehAbouei](https://github.com/FatemehAbouei)
 ---
 
 Built for structured, context-aware, and responsible AI-assisted software engineering.
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
