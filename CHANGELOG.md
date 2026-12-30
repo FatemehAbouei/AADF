@@ -2,7 +2,7 @@
 
 All notable changes to the AI Agentic Development Framework (AADF) are documented here.
 
-## Unreleased
+## [0.3.1] - Documentation and Cross-Platform Improvements
 
 ### Documentation
 
@@ -12,6 +12,11 @@ All notable changes to the AI Agentic Development Framework (AADF) are documente
 - Contribution guidelines
 - Security policy
 - Architecture diagrams
+
+### Fixed
+
+- Normalized context paths for cross-platform compatibility.
+- Added regression coverage for alternative project root paths.
 
 ## [0.3.0] — Bounded Orchestration
 

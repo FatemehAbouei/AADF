@@ -1,6 +1,6 @@
 # AADF — AI Agentic Development Framework
 
-[![Version](https://img.shields.io/badge/version-0.3.0-blue)](https://github.com/FatemehAbouei/AADF)
+[![Version](https://img.shields.io/badge/version-0.3.1-blue)](https://github.com/FatemehAbouei/AADF)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://www.python.org/)
 [![Tests](https://github.com/FatemehAbouei/AADF/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/FatemehAbouei/AADF/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
