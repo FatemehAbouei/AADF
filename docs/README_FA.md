@@ -6,7 +6,7 @@
 ## ۱. راه‌اندازی سریع در ویندوز
 ZIP را در مسیر جدید مثلاً G:\AADF-v0.3 استخراج کن تا پوشه مادر AADF جدا از نسخه‌های قبلی باقی بماند.
 ```cmd
-cd /d "G:\AADF-v0.3\AADF"
+cd /d "C:\Projects\AADF"
 python tools\check.py
 python -m unittest discover -s tests -v
 ```
@@ -15,10 +15,10 @@ python -m unittest discover -s tests -v
 ## ۲. ارتقای پروژه آزمایشی موجود
 قبل از ارتقا منتظر پایان اجرای OpenCode بمان، از کل پروژه و دیتابیس نسخه پشتیبان بگیر و پروژه را ببند. ابتدا گزارش تسک‌های نسخه قبلی را ذخیره/بررسی کن.
 ```cmd
-cd /d "G:\AADF-v0.3\AADF"
-upgrade.bat "G:\AADF_Test" --template python
-upgrade.bat "G:\AADF_Test" --template python --apply
-cd /d "G:\AADF_Test"
+cd /d "C:\Projects\AADF"
+upgrade.bat "C:\Projects\AADF-Demo" --template python
+upgrade.bat "C:\Projects\AADF-Demo" --template python --apply
+cd /d "C:\Projects\AADF-Demo"
 python .aadf\tools\runtime_check.py
 python .aadf\tools\aadf.py where
 python .aadf\tools\aadf.py report
@@ -27,9 +27,9 @@ python .aadf\tools\aadf.py report
 
 ## ۳. نصب روی پروژه دیگر
 ```cmd
-cd /d "G:\AADF-v0.3\AADF"
-install.bat "F:\CE_projects\Reza\AI\MyProject" --template rag
-install.bat "F:\CE_projects\Reza\AI\MyProject" --template rag --apply
+cd /d "C:\Projects\AADF"
+install.bat "C:\Projects\MyRAGApp" --template rag
+install.bat "C:\Projects\MyRAGApp" --template rag --apply
 ```
 قالب‌ها: python، rag، enterprise. قالب‌ها فقط Context هستند نه برنامه کامل. برای AGENTS.md یا opencode.json از قبل موجود، ادغام دستی لازم است. اگر KEEP نمایش داده شد، از مخزن مادر فایل پیشنهادی را بخوان و با نسخه پروژه مقایسه کن؛ مجوزهای قبلی را به‌صورت خودکار تغییر نده. اگر پوشه .opencode از قبل دارد، دستورات سفارشی محفوظ‌اند.
 
@@ -56,8 +56,8 @@ python .aadf\tools\context.py --include-source --include "src/*.py" --gitingest 
 
 از پوشه مادر هم امکان اجرا وجود دارد:
 ```cmd
-run_context.bat "G:\AADF_Test"
-run_context.bat "G:\AADF_Test" --include-source --include "task_manager.py" --graphify --allow-external
+run_context.bat "C:\Projects\AADF-Demo"
+run_context.bat "C:\Projects\AADF-Demo" --include-source --include "task_manager.py" --graphify --allow-external
 ```
 مرحله اول برای پروژه خالی نیاز نیست. اسکریپت‌های قدیمی run_automation.bat و setup.bat را دیگر روی پروژه AADF اجرا نکن.
 
@@ -114,12 +114,12 @@ python .aadf\tools\aadf.py configure 2 --depends 1 --acceptance "SQLite persists
 دستور از کاربر تأیید یک برنامه محدود می‌گیرد و برای انتقال گام‌ها از ابزار واقعی Python/SQLite استفاده می‌کند. چرخه corrective loop با ثبت اجرای واقعی تست، retry، سقف مرحله و زمان و بازبینی مستقل طراحی شده است. ۵ Agent راهنما، ۳ Skill و ۴ Command اضافه شدند. از جزئیات دستی در docs/ORCHESTRATION_FA.md استفاده کن.
 برای ارتقا از ۰.۲ پس از بستن OpenCode و بکاپ کامل پروژه:
 ```cmd
-cd /d "G:\AADF-v0.3\AADF"
+cd /d "C:\Projects\AADF"
 python tools\check.py
 python -m unittest discover -s tests -v
-upgrade.bat "G:\AADF_Test" --template python
-upgrade.bat "G:\AADF_Test" --template python --apply
-cd /d G:\AADF_Test
+upgrade.bat "C:\Projects\AADF-Demo" --template python
+upgrade.bat "C:\Projects\AADF-Demo" --template python --apply
+cd /d C:\Projects\AADF-Demo
 python .aadf\tools\runtime_check.py
 python .aadf\tools\aadf.py report
 python .aadf\tools\orchestrator.py list
